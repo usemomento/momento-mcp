@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "momento": {
+      "type": "http",
+      "url": "https://usemomento.live/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MOMENTO_API_KEY"
+      }
+    }
+  }
+}
